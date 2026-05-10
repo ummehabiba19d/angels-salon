@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Angels Salon — Islamabad | Beauty, Hair & Spa Experts</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="sparkles-bg" id="loaderSparkles"></div>
+  <div class="loader-name">Angels Salon</div>
+  <div class="loader-sub">By Rukhsana Hassan</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- Nav -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Angels<span>✦</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#videos">Gallery</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#booking" class="nav-book">Book Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-bg-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="sparkles-bg" id="heroSparkles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ Islamabad's Premier Beauty Destination ✦</div>
+    <h1 class="hero-title">Angels Salon</h1>
+    <p class="hero-sub">Where Every Woman Deserves to Feel Divine</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/923365629901" target="_blank" class="btn-primary">📞 Book Now on WhatsApp</a>
+      <a href="#services" class="btn-outline">✨ Explore Services</a>
+    </div>
+  </div>
+  <div class="scroll-arrow" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+    <span>Scroll</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-placeholder">
+          <img src="bride.jpg">
+        </div>
+        <div class="about-img-frame"></div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-label">✦ Our Story</span>
+        <h2 class="section-title">Beauty is Our <em>Art</em></h2>
+        <p>One of Islamabad's oldest and most trusted beauty salons, <strong>Angels Salon by Rukhsana Hassan</strong> has been redefining beauty since its founding. Located in the heart of I-8 Markaz, we are Makeup, Hair & Spa Experts dedicated to making every client feel like royalty.</p>
+        <p>Step into our ivory, gold, and rose-toned sanctuary where highly trained stylists embrace an artistic approach to every client — because beauty is not just a service, it's an experience.</p>
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-num" data-target="33">0</span><span class="stat-num">K+</span>
+            <span class="stat-lbl">Followers</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="2300">0</span><span class="stat-num">+</span>
+            <span class="stat-lbl">Transformations</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="15">0</span><span class="stat-num">+</span>
+            <span class="stat-lbl">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider">✦ ✦ ✦</div>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="reveal" style="text-align:center; margin-bottom:1rem;">
+      <span class="section-label">✦ What We Offer</span>
+      <h2 class="section-title">Our <em>Services</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <span class="service-icon">💄</span>
+        <h3>Bridal & Party Makeup</h3>
+        <p>Stunning bridal transformations and glamorous party looks tailored to your vision.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">✂️</span>
+        <h3>Hair Cut & Styling</h3>
+        <p>From classic cuts to modern styles — our expert stylists shape your signature look.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">🎨</span>
+        <h3>Hair Color & Balayage</h3>
+        <p>Vibrant colors, highlights, and sun-kissed balayage by our master colorists.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">💆</span>
+        <h3>Hair Treatments & Spa</h3>
+        <p>Nourishing hair treatments and relaxing spa services to revive your hair's glory.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">💅</span>
+        <h3>Manicure & Pedicure</h3>
+        <p>Indulge in luxurious nail care with premium polishes and soothing treatments.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">🧖</span>
+        <h3>Facials & Skin Care</h3>
+        <p>Radiance-boosting facials tailored to your skin type for a luminous glow.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">🧴</span>
+        <h3>Waxing & Threading</h3>
+        <p>Smooth, precise, and gentle hair removal for silky, flawless skin.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">👁️</span>
+        <h3>Eyebrows & Lashes</h3>
+        <p>Perfect brow shaping and lash extensions to frame and define your beauty.</p>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-icon">💇</span>
+        <h3>Blow Dry & Hair Wash</h3>
+        <p>Salon-fresh blowouts and deep cleansing hair washes for everyday luxury.</p>
+        <div class="gold-bar"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider">✦ ✦ ✦</div>
+
+<!-- Videos -->
+<section id="videos">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-label">✦ Instagram Reels</span>
+      <h2 class="section-title">Watch Us Work Our <em>Magic ✨</em></h2>
+      <p style="color:var(--text-mid);font-size:0.92rem;margin-top:0.5rem;">Real transformations. Real magic. Follow along.</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-card reveal">
+        <div class="video-placeholder">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <p>✨ Visit our Instagram<br>@angelssalon_<br>to watch our latest Reels</p>
+        </div>
+        <div class="video-overlay"><span>View on Instagram</span></div>
+      </div>
+      <div class="video-card reveal">
+        <div class="video-placeholder">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <p>💄 Bridal Makeups<br>Hair Transformations<br>& Spa Sessions</p>
+        </div>
+        <div class="video-overlay"><span>View on Instagram</span></div>
+      </div>
+      <div class="video-card reveal">
+        <div class="video-placeholder">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <p>🌸 33K+ Followers<br>Love Our Work<br>Come See Why!</p>
+        </div>
+        <div class="video-overlay"><span>View on Instagram</span></div>
+      </div>
+    </div>
+    <div class="insta-btn-wrap reveal">
+      <a href="https://www.instagram.com/angelssalon_/" target="_blank" class="btn-insta">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+        Follow @angelssalon_ on Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section id="why">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-label">✦ Why Angels</span>
+      <h2 class="section-title">Why <em>Choose Us?</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">⭐</div>
+        <h3>Expert Stylists</h3>
+        <p>Our highly trained and skilled professionals bring artistry to every client, every time.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🌿</div>
+        <h3>Premium Products</h3>
+        <p>We use only top-quality, trusted beauty products for safe and stunning results.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">👑</div>
+        <h3>Luxury Experience</h3>
+        <p>Step into a peaceful, royal atmosphere where you're treated like the queen you are.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">💖</div>
+        <h3>Trusted Since Years</h3>
+        <p>One of Islamabad's oldest and most beloved salons — a legacy of beauty and trust.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider">✦ ✦ ✦</div>
+
+<!-- Location -->
+<section id="location">
+  <div class="container">
+    <div class="reveal" style="text-align:center; margin-bottom:1rem;">
+      <span class="section-label">✦ Visit Us</span>
+      <h2 class="section-title">Find Us <em>📍</em></h2>
+    </div>
+    <div class="map-container reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3320.5!2d73.0479!3d33.6844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf1bbabbbbb%3A0x1234!2sAngels+Salon%2C+Plaza+2000%2C+I-8+Markaz%2C+Islamabad!5e0!3m2!1sen!2spk!4v1234567890"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <div class="info-cards">
+      <div class="info-card reveal">
+        <div class="info-card-icon">📍</div>
+        <div>
+          <h4>Our Address</h4>
+          <p>Suite #22, Plaza 2000<br>Tipu Sultan Road, I-8 Markaz<br>Islamabad, Pakistan</p>
+        </div>
+      </div>
+      <div class="info-card reveal">
+        <div class="info-card-icon">📞</div>
+        <div>
+          <h4>Contact Us</h4>
+          <p>051-4861007<br>0336-5629901</p>
+        </div>
+      </div>
+      <div class="info-card reveal">
+        <div class="info-card-icon">🕙</div>
+        <div>
+          <h4>Opening Hours</h4>
+          <p>Monday – Sunday<br>10:30 AM – 8:00 PM</p>
+        </div>
+      </div>
+      <div class="info-card reveal">
+        <div class="info-card-icon">💬</div>
+        <div>
+          <h4>WhatsApp Us</h4>
+          <p><a href="https://wa.me/923365629901" target="_blank" style="color:var(--deep-rose);text-decoration:none;">Chat with us →</a><br>Quick responses!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking -->
+<section id="booking">
+  <div class="container">
+    <div class="reveal" style="text-align:center; margin-bottom:3rem;">
+      <span class="section-label">✦ Appointments</span>
+      <h2 class="section-title">Book Your <em>Appointment</em></h2>
+      <p style="color:var(--text-mid);font-size:0.92rem;margin-top:0.5rem;">Reserve your spot and let the transformation begin.</p>
+    </div>
+    <div class="booking-inner reveal">
+      <div class="form-row">
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" />
+      </div>
+      <div class="form-row">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="e.g. 03XX-XXXXXXX" />
+      </div>
+      <div class="form-row">
+        <label>Select Service</label>
+        <select>
+          <option value="">— Choose a service —</option>
+          <option>Bridal & Party Makeup</option>
+          <option>Hair Cut & Styling</option>
+          <option>Hair Color & Balayage</option>
+          <option>Hair Treatments & Spa</option>
+          <option>Manicure & Pedicure</option>
+          <option>Facials & Skin Care</option>
+          <option>Waxing & Threading</option>
+          <option>Eyebrows & Lashes</option>
+          <option>Blow Dry & Hair Wash</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Preferred Date</label>
+        <input type="date" />
+      </div>
+      <button class="btn-submit" onclick="handleBooking()">✨ Confirm Appointment</button>
+      <div class="or-divider">or book instantly via</div>
+      <a href="https://wa.me/923365629901?text=Hi!%20I%20want%20to%20book%20an%20appointment%20at%20Angels%20Salon." target="_blank" class="btn-wa-alt">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="ft-logo">Angels Salon</span>
+      <p>By Rukhsana Hassan. One of Islamabad's oldest and most trusted beauty destinations — where every woman is treated like royalty.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/angelssalon_/" target="_blank" class="social-icon" title="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/angels.islamabad/" target="_blank" class="social-icon" title="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://wa.me/923365629901" target="_blank" class="social-icon" title="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#videos">Gallery</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#booking">Book Appointment</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:05148610077">📞 051-4861007</a></li>
+        <li><a href="tel:03365629901">📱 0336-5629901</a></li>
+        <li><a href="https://wa.me/923365629901" target="_blank">💬 WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/angelssalon_/" target="_blank">📸 @angelssalon_</a></li>
+        <li><a href="#">📍 I-8 Markaz, Islamabad</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Angels Salon by Rukhsana Hassan. All Rights Reserved.</span>
+    <span class="footer-hearts">Made with ♥ for every queen</span>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a id="wa-float" href="https://wa.me/923365629901" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <div class="wa-tooltip">Chat with us on WhatsApp!</div>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
